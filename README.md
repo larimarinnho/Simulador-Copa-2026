@@ -1,0 +1,1 @@
+# Simulador-Copa-2026
